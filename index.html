@@ -1,1 +1,251 @@
-<h1>Hello
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bret Evenson | Projects</title>
+  <meta name="description" content="Computer Science student at Lewis University with a cybersecurity minor. Projects in Java and Python.">
+  <style>
+    /* ---------- Colors and basics (change these to restyle the whole page) ---------- */
+    :root {
+      --bg: #0f1419;
+      --panel: #171d24;
+      --border: #26303b;
+      --text: #e6e9ed;
+      --muted: #9aa5b1;
+      --accent: #3ddc97;
+      --accent-dim: rgba(61, 220, 151, 0.12);
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      font-size: 17px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- Header ---------- */
+    header { padding: 88px 0 56px; border-bottom: 1px solid var(--border); }
+
+    .prompt {
+      font-family: var(--mono);
+      color: var(--accent);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    h1 { font-size: clamp(36px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; }
+
+    .tagline { color: var(--muted); font-size: 19px; margin-top: 12px; }
+
+    .about { max-width: 640px; margin-top: 24px; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 15px;
+      background: var(--panel);
+    }
+    .btn:hover { border-color: var(--accent); text-decoration: none; }
+    .btn.primary { background: var(--accent); color: #0b1410; border-color: var(--accent); font-weight: 600; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 56px 0; }
+    section + section { border-top: 1px solid var(--border); }
+
+    h2 {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 28px;
+    }
+
+    /* ---------- Project cards ---------- */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 20px; }
+    @media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover { border-color: #34414f; }
+
+    .card h3 { font-size: 20px; margin-bottom: 6px; }
+    .card .lang { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .card p { color: var(--muted); font-size: 16px; }
+
+    .card ul { margin: 14px 0 0 18px; color: var(--text); font-size: 15px; }
+    .card li { margin-bottom: 4px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+    .tag {
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-dim);
+      color: var(--accent);
+    }
+
+    .card .code-link { margin-top: auto; padding-top: 20px; font-size: 15px; font-weight: 600; }
+
+    /* ---------- Skills ---------- */
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--panel);
+      font-size: 15px;
+    }
+
+    footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header>
+    <div class="wrap">
+      <div class="prompt">bret@portfolio:~$ whoami</div>
+      <h1>Bret Evenson</h1>
+      <p class="tagline">Computer Science &middot; Cybersecurity minor &middot; Lewis University</p>
+      <p class="about">
+        I'm a CS student at Lewis University with a minor in cybersecurity and a 4.0 GPA.
+        I'm working toward a career in penetration testing and offensive security. Below are
+        some of the programs I've built in Java and Python.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/BretEvenson">GitHub</a>
+        <a class="btn" href="mailto:bretfevenson@icloud.com">Email me</a>
+        <!-- To add LinkedIn, uncomment the next line and paste your profile URL:
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-NAME">LinkedIn</a> -->
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <!-- To add a project: copy one <article class="card"> ... </article> block and edit it. -->
+  <section>
+    <div class="wrap">
+      <h2>// Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3>Weather Lookup CLI</h3>
+          <div class="lang">Python</div>
+          <p>A command-line app that pulls live weather for any city from the OpenWeatherMap API.</p>
+          <ul>
+            <li>Abstract base class for reusable API clients</li>
+            <li>Handles network, HTTP, and bad-JSON errors separately</li>
+            <li>API key loaded from an environment variable, never stored in the code</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">REST API</span>
+            <span class="tag">OOP</span>
+            <span class="tag">requests</span>
+            <span class="tag">dotenv</span>
+          </div>
+          <a class="code-link" href="https://github.com/BretEvenson/oop_weather_api">View code &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Campus Caf&eacute; Ordering System</h3>
+          <div class="lang">Java</div>
+          <p>A point-of-sale style ordering app with a menu, add-ons, drink sizes, and tax.</p>
+          <ul>
+            <li>Abstract <code>Product</code> class with <code>Food</code> and <code>Beverage</code> subclasses</li>
+            <li>Polymorphic pricing with enums for sizes and add-ons</li>
+            <li>Went through peer code review on GitHub</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Inheritance</span>
+            <span class="tag">Polymorphism</span>
+            <span class="tag">BigDecimal</span>
+          </div>
+          <a class="code-link" href="https://github.com/BretEvenson/CampusCafe2">View code &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Parking Permit Calculator</h3>
+          <div class="lang">Java</div>
+          <p>Prices campus parking permits based on resident or commuter status, vehicle type, carpooling, and length.</p>
+          <ul>
+            <li>Strategy pattern for resident and commuter pricing</li>
+            <li>Enums carry vehicle price multipliers</li>
+            <li>Input validation loops and a printed receipt</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Design Patterns</span>
+            <span class="tag">Interfaces</span>
+            <span class="tag">Enums</span>
+          </div>
+          <a class="code-link" href="https://github.com/BretEvenson/ParkingPermit">View code &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Wordle</h3>
+          <div class="lang">Java</div>
+          <p>A console version of Wordle: guess the five-letter word in six tries.</p>
+          <ul>
+            <li>Two-pass scoring that handles repeated letters correctly</li>
+            <li>Marks exact matches first, then misplaced letters</li>
+            <li>Input checking with custom error messages</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Algorithms</span>
+            <span class="tag">Collections</span>
+          </div>
+          <a class="code-link" href="https://github.com/BretEvenson/WordleProject">View code &rarr;</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section>
+    <div class="wrap">
+      <h2>// Tools &amp; Languages</h2>
+      <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Kali Linux</span>
+        <span class="skill">Raspberry Pi</span>
+        <span class="skill">Git &amp; GitHub</span>
+        <span class="skill">IntelliJ IDEA</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      &copy; 2026 Bret Evenson &middot; Hosted on GitHub Pages
+    </div>
+  </footer>
+
+</body>
+</html>
